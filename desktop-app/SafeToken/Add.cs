@@ -211,15 +211,12 @@ namespace _2FA_Token_Generator_App
 
             Debug.Write("Akun yang ditambahkan:");
             Debug.WriteLine(accountName);
-            Debug.Write("Secret Key yang ditambahkan:");
-            Debug.WriteLine(accountKey);
 
             // Memastikan bahwa kedua kolom tidak kosong
             if (!string.IsNullOrEmpty(accountName) && !string.IsNullOrEmpty(accountKey))
             {
                 // Menggabungkan teks dari kedua kolom menjadi satu string
                 string combinedText = $"add {accountName}/{accountKey}";
-                Debug.WriteLine(combinedText);
 
                 // Mengirimkan string ke serial port jika serial port sudah diinisialisasi
                 if (serialPortForm3 != null && serialPortForm3.IsOpen)

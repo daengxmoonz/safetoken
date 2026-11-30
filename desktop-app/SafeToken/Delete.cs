@@ -245,7 +245,6 @@ namespace _2FA_Token_Generator_App
                 }
                 System.Threading.Thread.Sleep(1000);
                 string response1 = serialPortFormDelete.ReadExisting();
-                Debug.WriteLine($"{response1}");
                 ParseAndLoadData1(response1);
             }
             else

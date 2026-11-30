@@ -259,8 +259,6 @@ namespace _2FA_Token_Generator_App
                     serialPort.PortName = selectedPort;
                     serialPort.Open();
                 }
-                Debug.Write("Input PIN:");
-                Debug.WriteLine(pin);
                 serialPort.Write(pin + "\n");
                 
 

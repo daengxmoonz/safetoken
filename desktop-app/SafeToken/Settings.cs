@@ -285,7 +285,6 @@ namespace _2FA_Token_Generator_App
             if (!string.IsNullOrEmpty(oldpin) && !string.IsNullOrEmpty(newpin) && !string.IsNullOrEmpty(confirmpin))
             {
                 string combinedText = $"newPIN {newpin}";
-                Debug.WriteLine(combinedText);
                 if (serialPortForm4 != null && serialPortForm4.IsOpen)
                 {
                     serialPortForm4.WriteLine(combinedText);
