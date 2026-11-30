@@ -4,8 +4,16 @@ site:
   structure:
     - type: space
       key: space-1
-      title: SafeToken.
+      title: English
       path: safetoken
       default: true
       content:
         directory: ./safetoken
+        language: en
+    - type: space
+      key: space-id
+      title: Bahasa Indonesia
+      path: id
+      content:
+        directory: ./safetoken-id
+        language: id
