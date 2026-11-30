@@ -1,9 +1,9 @@
 # Linkage between Desktop Application and Token Generator
 
-The desktop application and token generator are interconnected in the process of configuring and managing TOTP codes. When the user wants to enter or update the secret key, the desktop application will:
+The desktop application and the token generator work together to configure and manage TOTP codes. When you add or update a secret key, the desktop application:
 
-1. Encrypt the secret key with AES-256.
-2. Send the encrypted secret key to the token generator via USB connection.
-3. The token generator then stores the secret key in flash memory for use in generating TOTP codes
+1. **Encrypts** the secret key with **AES-256**.
+2. **Sends** the encrypted secret key to the token generator over USB.
+3. The token generator **stores** the key in its flash memory, ready to generate TOTP codes.
 
-The relationship between these two components ensures that SafeToken can be operated securely and efficiently, with all necessary settings made from the desktop application.
+This way SafeToken can be operated safely and efficiently, with every setting managed from the desktop application.

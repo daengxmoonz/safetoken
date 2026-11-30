@@ -1,36 +1,45 @@
 # Table of contents
 
-* [Why should you use this 2FA TOTP?](README.md)
+* [SafeToken](README.md)
+* [How 2FA with TOTP works](two-factor-authentication-with-totp.md)
 
-## Introduction
+## Description
 
-* [Purpose of this Gitbook](introduction/purpose-of-this-gitbook.md)
-
-## DESCRIPTION
-
+* [Overview](description/README.md)
 * [Token Generator](description/token-generator.md)
 * [Desktop Application](description/desktop-application.md)
 * [Linkage between Desktop Application and Token Generator](description/linkage-between-desktop-application-and-token-generator.md)
 
-***
+## Token Generator Guide
 
-* [Two Factor Authentication Process Mechanism With TOTP](two-factor-authentication-process-mechanism-with-totp.md)
+* [Overview](token-generator-guide/README.md)
+* [Home Page](token-generator-guide/home-page.md)
+* [PIN Verification Page](token-generator-guide/pin-verification-page.md)
+* [Main Menu Page](token-generator-guide/main-menu-page.md)
+* [Generate Code Page](token-generator-guide/generate-code-page.md)
+* [Help Menu Page](token-generator-guide/help-menu-page.md)
 
-## TOKEN GENERATOR USAGE GUIDE
+## Desktop Application Guide
 
-* [Home Page](token-generator-usage-guide/home-page.md)
-* [PIN Verification Page](token-generator-usage-guide/pin-verification-page.md)
-* [Main Menu Page](token-generator-usage-guide/main-menu-page.md)
-* [Generate Code Page](token-generator-usage-guide/generate-code-page.md)
-* [Help Menu Page](token-generator-usage-guide/help-menu-page.md)
+* [Getting started](desktop-application-guide/README.md)
+* [Login Page](desktop-application-guide/login-page.md)
+* [Home Page](desktop-application-guide/home-page.md)
+* [Add Account Page](desktop-application-guide/add-account-page.md)
+* [Delete Account Page](desktop-application-guide/delete-account-page.md)
+* [Settings Page](desktop-application-guide/settings-page.md)
 
-## DESKTOP APPLICATION USAGE GUIDE
+## Platform Integration
 
-* [Intro](desktop-application-usage-guide/intro.md)
-* [Login Page](desktop-application-usage-guide/login-page.md)
-* [Home Page](desktop-application-usage-guide/home-page.md)
-* [Copy of Home Page](desktop-application-usage-guide/copy-of-home-page.md)
+* [Overview](platform-integration/README.md)
+* [Google](platform-integration/google.md)
+* [Facebook](platform-integration/facebook.md)
+* [Instagram](platform-integration/instagram.md)
+
+## Help
+
+* [Troubleshooting](troubleshooting.md)
 
 ## About SafeToken
 
-* [🧑‍🎓 Team SafeToken](about-safetoken/team-safetoken.md)
+* [Summary](about/summary.md)
+* [Team SafeToken](about/team-safetoken.md)
