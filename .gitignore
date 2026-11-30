@@ -15,5 +15,5 @@ desktop.ini
 .vscode/
 *.swp
 
-# Build output rules live in firmware/.gitignore and desktop-app/.gitignore,
-# so the release binaries in SafeToken_Installer/ and SafeToken_Portable/ are not affected.
+# Release binaries go to GitHub Releases, not into the repo
+*.zip

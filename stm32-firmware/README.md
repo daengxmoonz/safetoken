@@ -42,7 +42,7 @@ The project is named `Final_Exam` inside the IDE because that was its name durin
 ## Build and flash
 
 1. Install **STM32CubeIDE** (made with 1.13.2, STM32Cube FW_F4 V1.28.0).
-2. *File → Import → General → Existing Projects into Workspace*, then choose this `firmware/` folder.
+2. *File → Import → General → Existing Projects into Workspace*, then choose this `stm32-firmware/` folder.
 3. Build with *Project → Build Project* (Debug configuration). The output is `Debug/Final_Exam.elf`.
 4. Plug in an ST-Link to SWD (PA13/PA14) and run *Run → Debug As → STM32 C/C++ Application*. You can also flash the `.elf`/`.hex` with STM32CubeProgrammer.
 
@@ -53,3 +53,7 @@ Debug launch files (`*.launch`) are not in the repo because they hold paths and 
 - AES-CBC uses a fixed IV (`000102…0f`). Every write re-encrypts with the same key and IV.
 - `storage.c` uses `malloc`/`realloc` heavily, with little bounds checking.
 - The real time comes from the desktop app (`time` command). There is no battery-backed RTC.
+
+## License
+
+This firmware is licensed under [GPL-3.0](LICENSE), because it is built with the GPL-3.0 SSD1306 and FLASH_SECTOR_F4 drivers. See [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) for every component.
