@@ -1,0 +1,31 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.hex
+*.bin
+# Debug launch configs hold machine-specific paths and the ST-Link serial number
+*.launch
+.metadata/
+RemoteSystemsTempFiles/
+
+# Keil MDK (if the project is ever regenerated for Keil)
+*.uvguix.*
+*.uvoptx
+*.axf
+*.lst
+*.dep
+*.crf
+*.lnp
+*.iex
+*.build_log.htm
+JLinkLog.txt
+DebugConfig/
+Listings/
+Objects/

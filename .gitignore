@@ -1,0 +1,19 @@
+# Signing keys and certificates: never commit
+*.pfx
+*.snk
+*.p12
+*.key
+*.pem
+
+# TOTP backups exported by the app (contain real secret keys)
+BackupKey*.txt
+
+# OS / editors
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.swp
+
+# Build output rules live in firmware/.gitignore and desktop-app/.gitignore,
+# so the release binaries in SafeToken_Installer/ and SafeToken_Portable/ are not affected.

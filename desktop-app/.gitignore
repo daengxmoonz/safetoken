@@ -1,0 +1,14 @@
+# Visual Studio / .NET Framework
+.vs/
+[Bb]in/
+[Oo]bj/
+publish/
+packages/
+*.user
+*.suo
+*.rsuser
+*.userprefs
+*.cache
+*.pdb
+# ClickOnce signing key: generate your own in Project > Properties > Signing
+*_TemporaryKey.pfx
