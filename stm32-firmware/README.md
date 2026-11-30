@@ -4,6 +4,8 @@ Firmware for the SafeToken hardware TOTP token. It generates 6-digit TOTP codes 
 
 ## Hardware
 
+![SafeToken pin map on the STM32F411 Black Pill](docs/pinout.svg)
+
 | Part | Connection |
 |---|---|
 | MCU | STM32F411CEU6 ("Black Pill"), 25 MHz HSE |
