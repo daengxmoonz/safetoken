@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: SafeToken.
+  structure:
+    - type: space
+      key: space-1
+      title: SafeToken.
+      path: safetoken
+      default: true
+      content:
+        directory: ./safetoken
